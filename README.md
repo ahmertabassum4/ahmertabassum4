@@ -1,16 +1,60 @@
-## Hi there 👋
+## Hi, I'm Ahmer 👋
 
-<!--
-**ahmertabassum4/ahmertabassum4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https://github.com/mbzuai-nlp)) working on **LLM evaluation, multilingual NLP and AI agents**. I build benchmarks and evaluation pipelines that show where language models and agents actually fail, especially for under-served languages like Urdu and Arabic.
 
-Here are some ideas to get you started:
+**Research interests:** LLM evaluation & benchmarks · multilingual & low-resource NLP (Urdu, Arabic) · RAG & long-context QA · phone and computer-use agents · safety & reasoning data · code-switched speech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=JAZ7mlsAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmer-tabassum/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ahmertabassumuae@gmail.com)
+
+---
+
+### 📰 News
+- **2026**: Two papers at **EMNLP 2026** (UrduMMLU in the main conference, and a paper in Findings)
+- **2026**: Contributor to the **Jais 3** technical report on Arabic-centric agentic AI
+- **2026**: Two papers at the **COLM 2026 Workshop on Efficient Reasoning**
+
+### 📄 Publications
+*\* = first author. Full list on [Google Scholar](https://scholar.google.com/citations?user=JAZ7mlsAAAAJ).*
+
+**Conference**
+- **UrduMMLU: A Massive Multitask Benchmark for Urdu Language Understanding**\*<br>
+  **A. Tabassum**, S. Ahmad, H. Iqbal, O. Aijaz, M. Ahsan, P. Nakov. *EMNLP 2026 (Main)*
+- **The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering**<br>
+  D. Banerjee, O. Aijaz, **A. Tabassum**, Z. Xie, P. Nakov, V. Stoyanov. *Findings of EMNLP 2026*
+
+**Technical reports & preprints**
+- **Jais 3: Introducing Arabic-centric Agentic AI**<br>
+  IFM Team (incl. **A. Tabassum**). *arXiv:2611.10224, 2026*
+- **PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks**<br>
+  O. Aijaz, N. Ranjan, **A. Tabassum**, et al. *arXiv:2611.41383, 2026*
+- **Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries**<br>
+  O. Aijaz, N. Ranjan, M. Maqsood, **A. Tabassum**, et al. *arXiv:2611.41565, 2026*
+- **SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning**<br>
+  F. Thior, **A. Tabassum**, H. Siddiqui, H. Aldarmaki, T. Solorio. *arXiv:2610.31415, 2026* · [code](https://github.com/ahmertabassum4/Meta-Learning-NLP)
+
+**Workshop**
+- **Safety Lost in Translation: Usable Yield and the Cost of Thinking in Safety-Data Localization**\*<br>
+  **A. Tabassum**, N. Ranjan, M. Maqsood, O. Aijaz, et al. *COLM 2026 Workshop on Efficient Reasoning*
+- **Minimum Sufficient Reasoning: How Much Chain-of-Thought Does Training Data Need?**<br>
+  M. Maqsood, N. Ranjan, O. Aijaz, **A. Tabassum**, et al. *COLM 2026 Workshop on Efficient Reasoning*
+
+### 🔬 Current work
+- A cultural-knowledge benchmark for Pakistan, with its own annotation platform and writer/reviewer workflow *(in preparation)*
+- Multilingual LLM-as-judge for over-refusal on health questions
+- Reproducible evaluation pipelines for computer-use, web and multimodal agents (OSWorld-Verified, MMMU-Pro, web-agent benchmarks)
+
+### 🧪 Selected projects
+| Project | What it is | Stack |
+|---|---|---|
+| [Meta-Learning-NLP](https://github.com/ahmertabassum4/Meta-Learning-NLP) | Code for **SyRA-CS**: Hindi–English code-switched ASR, fine-tuning Wav2Vec2 on CS-FLEURS and evaluating on real-world OpenSLR-104 speech (WER/CER) | Wav2Vec2, torchaudio |
+| [bea2025-mistake-identification](https://github.com/ahmertabassum4/bea2025-mistake-identification) | BEA 2025 Shared Task (Track 1): does an AI tutor recognise a student's math mistake? Classical ML ensemble vs. LLM prompting (few-shot, retrieval, CoT) vs. LoRA/QLoRA fine-tuning | PyTorch, PEFT, FAISS |
+| [Interpretability-lab](https://github.com/ahmertabassum4/Interpretability-lab) | How Gemma-2-2B encodes sentiment: MLP activations, layer-wise PCA, linear probes, predictive neurons and ablations | Transformers, scikit-learn |
+| [media-scope](https://github.com/ahmertabassum4/media-scope) | Visual dataset of ~2,900 news-site snapshots labelled with MBFC factuality and bias, for multimodal source-credibility research | Python, pandas |
+| [RAG-demo](https://github.com/ahmertabassum4/RAG-demo) | Full-stack retrieval-augmented generation demo (backend + frontend) | Python |
+
+### 🛠️ Toolbox
+**ML / NLP:** PyTorch · 🤗 Transformers · PEFT / LoRA / QLoRA · Unsloth · scikit-learn · FAISS<br>
+**Evaluation:** benchmark construction · LLM-as-judge pipelines · agent eval harnesses · human annotation platforms<br>
+**Engineering:** Python · AWS EC2 · Git · LaTeX
