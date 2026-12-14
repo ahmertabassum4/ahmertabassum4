@@ -13,7 +13,7 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
 ### 📰 News
 - **2026**: Two papers at **EMNLP 2026** (first-author UrduMMLU in the main conference, and a co-first-author paper in Findings)
 - **2026**: Contributor to the **Jais 3** technical report on Arabic-centric agentic AI
-- **2026**: Two papers at the **COLM 2026 Workshop on Efficient Reasoning**
+- **2026**: Three papers at the **COLM 2026 Workshop on Efficient Reasoning**
 
 ### 📄 Publications
 *\* Equal contribution. Full list on [Google Scholar](https://scholar.google.com/citations?user=JAZ7mlsAAAAJ).*
