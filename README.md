@@ -11,18 +11,18 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
 ---
 
 ### 📰 News
-- **2026**: Two papers at **EMNLP 2026** (UrduMMLU in the main conference, and a paper in Findings)
+- **2026**: Two papers at **EMNLP 2026** (first-author UrduMMLU in the main conference, and a co-first-author paper in Findings)
 - **2026**: Contributor to the **Jais 3** technical report on Arabic-centric agentic AI
 - **2026**: Two papers at the **COLM 2026 Workshop on Efficient Reasoning**
 
 ### 📄 Publications
-*\* = first author. Full list on [Google Scholar](https://scholar.google.com/citations?user=JAZ7mlsAAAAJ).*
+*\* Equal contribution. Full list on [Google Scholar](https://scholar.google.com/citations?user=JAZ7mlsAAAAJ).*
 
 **Conference**
-- **UrduMMLU: A Massive Multitask Benchmark for Urdu Language Understanding**\*<br>
-  **A. Tabassum**, S. Ahmad, H. Iqbal, O. Aijaz, M. Ahsan, P. Nakov. *EMNLP 2026 (Main)*
+- **UrduMMLU: A Massive Multitask Benchmark for Urdu Language Understanding**<br>
+  **A. Tabassum**\*, S. Ahmad\*, H. Iqbal\*, O. Aijaz, M. Ahsan, P. Nakov. *EMNLP 2026 (Main)* · **First author** · [paper](https://arxiv.org/abs/2606.07167)
 - **The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering**<br>
-  D. Banerjee, O. Aijaz, **A. Tabassum**, Z. Xie, P. Nakov, V. Stoyanov. *Findings of EMNLP 2026*
+  D. Banerjee\*, O. Aijaz\*, **A. Tabassum**\*, Z. Xie, P. Nakov, V. Stoyanov. *Findings of EMNLP 2026* · **Co-first author** · [paper](https://arxiv.org/abs/2610.26951)
 
 **Technical reports & preprints**
 - **Jais 3: Introducing Arabic-centric Agentic AI**<br>
@@ -35,8 +35,8 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
   F. Thior, **A. Tabassum**, H. Siddiqui, H. Aldarmaki, T. Solorio. *arXiv:2610.31415, 2026* · [code](https://github.com/ahmertabassum4/Meta-Learning-NLP)
 
 **Workshop**
-- **Safety Lost in Translation: Usable Yield and the Cost of Thinking in Safety-Data Localization**\*<br>
-  **A. Tabassum**, N. Ranjan, M. Maqsood, O. Aijaz, et al. *COLM 2026 Workshop on Efficient Reasoning*
+- **Safety Lost in Translation: Usable Yield and the Cost of Thinking in Safety-Data Localization**<br>
+  **A. Tabassum**, N. Ranjan, M. Maqsood, O. Aijaz, et al. *COLM 2026 Workshop on Efficient Reasoning* · **First author**
 - **Minimum Sufficient Reasoning: How Much Chain-of-Thought Does Training Data Need?**<br>
   M. Maqsood, N. Ranjan, O. Aijaz, **A. Tabassum**, et al. *COLM 2026 Workshop on Efficient Reasoning*
 
