@@ -41,7 +41,10 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
   M. Maqsood, N. Ranjan, O. Aijaz, **A. Tabassum**, et al. *COLM 2026 Workshop on Efficient Reasoning*
 
 ### 🔬 Current work
-- Reproducible evaluation pipelines for computer-use, web and multimodal agents (OSWorld-Verified, MMMU-Pro, web-agent benchmarks)
+- **Mechanistic interpretability**: understanding how LLMs represent and use knowledge internally
+- **Alignment in high-stakes domains**: studying misalignment and refusal behaviour of LLMs in medical settings
+- **Cultural knowledge in LLMs**: building benchmarks that test how well models understand under-represented cultures
+- **Agent evaluation**: reproducible pipelines for computer-use, web and multimodal agents (OSWorld-Verified, MMMU-Pro, web-agent benchmarks)
 
 ### 🧪 Selected projects
 | Project | What it is | Stack |
@@ -50,7 +53,7 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
 | [bea2025-mistake-identification](https://github.com/ahmertabassum4/bea2025-mistake-identification) | BEA 2025 Shared Task (Track 1): does an AI tutor recognise a student's math mistake? Classical ML ensemble vs. LLM prompting (few-shot, retrieval, CoT) vs. LoRA/QLoRA fine-tuning | PyTorch, PEFT, FAISS |
 | [Interpretability-lab](https://github.com/ahmertabassum4/Interpretability-lab) | How Gemma-2-2B encodes sentiment: MLP activations, layer-wise PCA, linear probes, predictive neurons and ablations | Transformers, scikit-learn |
 | [media-scope](https://github.com/ahmertabassum4/media-scope) | Visual dataset of ~2,900 news-site snapshots labelled with MBFC factuality and bias, for multimodal source-credibility research | Python, pandas |
-| [RAG-demo](https://github.com/ahmertabassum4/RAG-demo) | Full-stack retrieval-augmented generation demo (backend + frontend) | Python |
+
 
 ### 🛠️ Toolbox
 **ML / NLP:** PyTorch · 🤗 Transformers · PEFT / LoRA / QLoRA · Unsloth · scikit-learn · FAISS<br>
