@@ -41,8 +41,6 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
   M. Maqsood, N. Ranjan, O. Aijaz, **A. Tabassum**, et al. *COLM 2026 Workshop on Efficient Reasoning*
 
 ### 🔬 Current work
-- A cultural-knowledge benchmark for Pakistan, with its own annotation platform and writer/reviewer workflow *(in preparation)*
-- Multilingual LLM-as-judge for over-refusal on health questions
 - Reproducible evaluation pipelines for computer-use, web and multimodal agents (OSWorld-Verified, MMMU-Pro, web-agent benchmarks)
 
 ### 🧪 Selected projects
