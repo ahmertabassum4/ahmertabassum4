@@ -29,8 +29,6 @@ I'm an **AI Researcher at [MBZUAI](https://mbzuai.ac.ae)** ([@mbzuai-nlp](https:
   IFM Team (incl. **A. Tabassum**). *arXiv:2611.10224, 2026*
 - **SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning**<br>
   F. Thior, **A. Tabassum**, H. Siddiqui, H. Aldarmaki, T. Solorio. *arXiv:2610.31415, 2026* .
-- **PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks**<br>
-  O. Aijaz, N. Ranjan, **A. Tabassum**, et al. *arXiv:2611.41383, 2026*
 - **Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries**<br>
   O. Aijaz, N. Ranjan, M. Maqsood, **A. Tabassum**, et al. *arXiv:2611.41565, 2026*
 
